@@ -247,11 +247,11 @@ nav a.on {
 .bn h1 { max-width: 17ch; text-transform: uppercase; line-height: 1.05; letter-spacing: -0.02em; }
 .bn p { color: #d6d6d6; font-size: 1.25rem; margin: 24px 0 34px; max-width: 56ch; line-height: 1.6; }
 
-.bn.i1 { background-image: url(../images/hero-home.jpg); }
-.bn.i2 { background-image: url(../images/hero-work.jpg); }
-.bn.i3 { background-image: url(../images/hero-about.jpg); }
-.bn.i4 { background-image: url(../images/hero-contact.jpg); }
-.bn.i5 { background-image: url(../images/oman.jpg); }
+.bn.i1 { background-image: url(../images/hero-home.webp); }
+.bn.i2 { background-image: url(../images/hero-work.webp); }
+.bn.i3 { background-image: url(../images/hero-about.webp); }
+.bn.i4 { background-image: url(../images/hero-contact.webp); }
+.bn.i5 { background-image: url(../images/oman.webp); }
 
 /* --------------------------------------------------------------------------
    Stats Bar — Smoked Espresso Metric Ribbon

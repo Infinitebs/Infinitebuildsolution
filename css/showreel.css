@@ -1,0 +1,43 @@
+/* Home page: video above the completed-projects cards. Loaded only on index.html. */
+
+.reel {
+  max-width: 920px;
+  margin: 0 auto 44px;
+}
+
+.reel-frame {
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, .14);
+  border-radius: 17px;
+  background: #1a1109;
+  box-shadow: 0 14px 34px rgba(54, 30, 10, .26);
+}
+
+.reel-frame video {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background: #1a1109;
+}
+
+.reel-caption {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 4px 16px;
+  padding: 14px 4px 0;
+}
+.reel-caption strong {
+  font-family: var(--serif);
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: var(--fg);
+}
+.reel-caption span { font-size: .85rem; letter-spacing: .08em; text-transform: uppercase; color: var(--or); }
+.reel-caption a { font-size: .9rem; font-weight: 600; color: var(--fg-sec); }
+.reel-caption a:hover { color: var(--or); }
+
+@media (max-width: 860px) {
+  .reel { margin-bottom: 32px; }
+}

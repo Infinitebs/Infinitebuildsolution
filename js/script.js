@@ -1,9 +1,9 @@
 var P=[
-{t:'An Interior and Fit out project',c:'Completed',l:'Bengaluru',s:'Client: Presidency University. Complete transformation including audio visual and acoustical works',v:'Contract value: 71 Lakhs, Duration: 3 months',a:'Ar. Farhad H. Malagi',i:'images/auditorium.jpg',k:'interiors'},
-{t:'A seminar hall of 243 seater',c:'Completed',l:'Bengaluru',s:'Complete Acoustical, HVAC, Fire fighting, Electrical works',v:'Value: 2.7 Cr, Duration: 6 months',a:'Ar. Rahul Manohar, Mumbai',i:'images/seminar-hall.jpg',k:'commercial'},
-{t:'A private villa for a client',c:'Completed',l:'Mandya',s:'Area: 4400 Sft. Turn Key construction with interiors',v:'Value: 1.1 Cr, Duration: 2 years',a:'Ar. Farhad H. Malagi',i:'images/villa-mandya.jpg',k:'residential'},
-{t:'An Interior and Fit out project',c:'Completed',l:'Bengaluru',s:'Client: Presidency University. Normal hall to Moot court transformation',v:'Value: 32 Lakhs, Duration: 2.5 months',a:'Ar. Farhad H. Malagi',i:'images/moot-court.jpg',k:'interiors'},
-{t:'A Convention center',c:'Ongoing',l:'Chikkamagaluru',s:'Complete Civil and Architectural works',v:'Value: 5.5 Cr, Duration: 24 months',a:'Ar. Farhad H. Malagi',i:'images/convention-centre.jpg',k:'commercial'},
+{t:'An Interior and Fit out project',c:'Completed',l:'Bengaluru',s:'Client: Presidency University. Complete transformation including audio visual and acoustical works',v:'Contract value: 71 Lakhs, Duration: 3 months',a:'Ar. Farhad H. Malagi',i:'images/auditorium.webp',k:'interiors'},
+{t:'A seminar hall of 243 seater',c:'Completed',l:'Bengaluru',s:'Complete Acoustical, HVAC, Fire fighting, Electrical works',v:'Value: 2.7 Cr, Duration: 6 months',a:'Ar. Rahul Manohar, Mumbai',i:'images/seminar-hall.webp',k:'commercial'},
+{t:'A private villa for a client',c:'Completed',l:'Mandya',s:'Area: 4400 Sft. Turn Key construction with interiors',v:'Value: 1.1 Cr, Duration: 2 years',a:'Ar. Farhad H. Malagi',i:'images/villa-mandya.webp',k:'residential'},
+{t:'An Interior and Fit out project',c:'Completed',l:'Bengaluru',s:'Client: Presidency University. Normal hall to Moot court transformation',v:'Value: 32 Lakhs, Duration: 2.5 months',a:'Ar. Farhad H. Malagi',i:'images/moot-court.webp',k:'interiors'},
+{t:'A Convention center',c:'Ongoing',l:'Chikkamagaluru',s:'Complete Civil and Architectural works',v:'Value: 5.5 Cr, Duration: 24 months',a:'Ar. Farhad H. Malagi',i:'images/convention-centre.webp',k:'commercial'},
 {t:'A private villa for a client',c:'Completed',l:'Mysuru',s:'Area: 8500 Sq. ft. Turn Key construction with interiors',v:'Value: 3.1 Cr, Duration: 2.5 years',a:'Ar. Farhad H. Malagi',k:'residential'},
 {t:'A private twin villas for a client',c:'Completed',l:'Channagiri, Davanagere',s:'Complete Civil and Architectural and interior works',v:'Value: 3.9 Cr, Duration: 2.5 years',a:'Ar. Pavan Samuel & Ar. Tony and Ar. Farhad',k:'residential'},
 {t:'A private villa for a client',c:'Completed',l:'Davanagere',s:'Area: 5500 Sft. Turn Key construction with interiors',v:'Value: 1.8 Cr, Duration: 2 years',a:'Ar. Farhad H. Malagi',k:'residential'},
@@ -14,10 +14,10 @@ var P=[
 {t:'Transformation project of an existing restaurant',c:'Completed',l:'Mysuru',s:'Turn Key Civil and Architectural Construction',v:'Value: 27 Lakhs, Duration: 4 months',a:'Ar. Sushant D S',k:'commercial'},
 {t:'National institute of technology (North)',c:'Completed',l:'Mysuru',s:'Client: National institute of engineering, Mysuru. Construction of foundation and retaining wall',v:'Value: 2.14 Cr, Duration: 4 months',k:'commercial'},
 {t:'An Interior and Fit out project',c:'Completed',l:'Bengaluru',s:'Client: Presidency University. Transformation of class rooms including audio visual and acoustical works',v:'Contract value: 13.5 Lakhs/Class rooms, Duration: 30 days/per class room',a:'Ar. Farhad H. Malagi',k:'interiors'},
-{t:'Transformation project of an existing Bunglow',c:'Completed',l:'Mysuru',s:'Turn Key Civil and Architectural Construction',v:'Value: 12 Lakhs, Duration: 4 months',i:'images/bungalow.jpg',k:'residential'},
-{t:'An Interior and Fit out project',c:'Ongoing',l:'Bengaluru',s:'Client: Presidency University. Complete transformation including audio visual and acoustical works',v:'Value: 82 Lakhs, Duration: 6 months',a:'Ar. Farhad H. Malagi',i:'images/ongoing-82.jpg',k:'interiors'},
-{t:'An Interior and Fit out project',c:'Ongoing',l:'Bengaluru',s:'Client: Presidency University. Complete transformation including audio visual and acoustical works',v:'Value: 3 Cr, Duration: 8 months',a:'Ar. Farhad H. Malagi',i:'images/ongoing-3cr.jpg',k:'interiors'},
-{t:'An Interior and Fit out project',c:'Ongoing',l:'Bengaluru',s:'Client: Presidency University. Placement office transformation',v:'Value: 89 Lakhs, Duration: 4 months',a:'Ar. Farhad H. Malagi',i:'images/ongoing-placement.jpg',k:'interiors'}
+{t:'Transformation project of an existing Bunglow',c:'Completed',l:'Mysuru',s:'Turn Key Civil and Architectural Construction',v:'Value: 12 Lakhs, Duration: 4 months',i:'images/bungalow.webp',k:'residential'},
+{t:'An Interior and Fit out project',c:'Ongoing',l:'Bengaluru',s:'Client: Presidency University. Complete transformation including audio visual and acoustical works',v:'Value: 82 Lakhs, Duration: 6 months',a:'Ar. Farhad H. Malagi',i:'images/ongoing-82.webp',k:'interiors'},
+{t:'An Interior and Fit out project',c:'Ongoing',l:'Bengaluru',s:'Client: Presidency University. Complete transformation including audio visual and acoustical works',v:'Value: 3 Cr, Duration: 8 months',a:'Ar. Farhad H. Malagi',i:'images/ongoing-3cr.webp',k:'interiors'},
+{t:'An Interior and Fit out project',c:'Ongoing',l:'Bengaluru',s:'Client: Presidency University. Placement office transformation',v:'Value: 89 Lakhs, Duration: 4 months',a:'Ar. Farhad H. Malagi',i:'images/ongoing-placement.webp',k:'interiors'}
 ];
 
 function card(p,big){
@@ -103,14 +103,23 @@ if(galBtns.length){
 
 // Blogs & Vlogs toggle + video cards renderer
 // Drop .mp4/.webm files in /videos/ and add entries below:
-// { t: 'Title', c: 'CATEGORY', d: 'Short summary', src: 'videos/filename.webm', poster: 'images/thumb.jpg', duration: '0:59', date: 'Bengaluru' }
+// { t: 'Title', c: 'CATEGORY', d: 'Short summary', src: 'videos/filename.webm', poster: 'images/thumb.webp', duration: '0:59', date: 'Bengaluru' }
 var VLOGS = [
+  {
+    t: 'Completed Project Walkthrough',
+    c: 'RESIDENTIAL',
+    d: 'A guided video tour of one of our completed residences, from the entrance through the fitted kitchen and finished interiors.',
+    src: 'videos/showreel.webm',
+    poster: 'images/showreel.webp',
+    duration: '3:00',
+    date: 'Karnataka'
+  },
   {
     t: 'Seminar Hall Transformation — Bengaluru',
     c: 'INSTITUTIONAL FIT-OUT',
     d: 'Video walkthrough of our 243-seater seminar hall transformation featuring acoustical wall treatments, HVAC, fire fighting, and electrical works.',
     src: 'videos/seminar hall.webm',
-    poster: 'images/seminar-hall.jpg',
+    poster: 'images/gallery/hall-2.webp',
     duration: '0:59',
     date: 'Bengaluru'
   },
@@ -119,7 +128,7 @@ var VLOGS = [
     c: 'INSTITUTIONAL FIT-OUT',
     d: 'Extended interior tour showcasing finished ceiling acoustics, tiered seating geometry, lighting, and integrated audiovisual execution.',
     src: 'videos/seminar hall 2.webm',
-    poster: 'images/auditorium.jpg',
+   poster: 'images/seminar-hall.webp',
     duration: '1:10',
     date: 'Bengaluru'
   },
@@ -128,7 +137,7 @@ var VLOGS = [
     c: 'INTERIORS & FIT-OUT',
     d: 'Complete transformation of a conventional hall into a custom-built moot court with acoustic panelling and bespoke interior fit-out.',
     src: 'videos/court hall.webm',
-    poster: 'images/moot-court.jpg',
+    poster: 'images/moot-court.webp',
     duration: '1:08',
     date: 'Bengaluru'
   },

@@ -331,3 +331,5 @@ h2, h3,
 }
 @media (max-width: 860px) { .wa-fab img { width: 68px; } .wa-label { display: none; } }
 @media (prefers-reduced-motion: reduce) { .wa-fab img { animation: none; } }
+.w.sec { padding-left: 28px; padding-right: 28px; }
+@media (max-width: 860px) { .w.sec { padding-left: 20px; padding-right: 20px; } }

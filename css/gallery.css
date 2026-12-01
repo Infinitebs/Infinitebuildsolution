@@ -1,0 +1,224 @@
+/* ==========================================================================
+   Gallery page: one card per project (details + photo slideshow) and a lightbox.
+   Loaded after background.css, only on gallery.html.
+   ========================================================================== */
+
+/* .sec in style.css resets the .w side padding, so set it again here */
+#gallery > .w.sec { padding-inline: 28px; }
+
+.pj-count { margin: -10px 0 26px; font-size: .95rem; color: var(--fg-sec); }
+
+.proj-list {
+  display: grid;
+  gap: 24px;
+  max-width: 1120px;
+  margin-inline: auto;
+}
+
+
+/* ---------- project card ---------- */
+.proj {
+  /* light text on the coffee-brown card */
+  --fg: #f7f0e6;
+  --fg-sec: #dccdbb;
+  --fg-mut: #b8a592;
+  --media-h: 370px;
+  display: grid;
+  grid-template-columns: minmax(0, .75fr) minmax(0, 1.35fr);
+  background: var(--bg-card);
+  border: 1px solid rgba(255, 255, 255, .14);
+  border-radius: 17px;
+  overflow: hidden;
+  color: var(--fg);
+  box-shadow: 0 14px 34px rgba(54, 30, 10, .26);
+}
+.proj[hidden] { display: none; }
+
+
+/* ---------- details panel ---------- */
+.proj-info { display: flex; flex-direction: column; gap: 11px; padding: 26px 25px; }
+.proj-top { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+
+.proj-status,
+.proj-cat {
+  font: 700 .72rem/1 "Archivo", system-ui, sans-serif;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  padding: 7px 12px;
+  border-radius: 99px;
+}
+.proj-status { background: rgba(255, 255, 255, .10); color: #efe3d3; border: 1px solid rgba(255, 255, 255, .20); }
+.proj-status.on { background: var(--or); color: #0a0a0a; border-color: var(--or); }
+.proj-cat { color: #ff8a4f; padding-left: 4px; }
+
+.proj h3 { margin: 2px 0 0; font-size: 1.45rem; color: #fff; }
+.proj-place { margin: -4px 0 4px; color: var(--fg-sec); font-size: 1rem; }
+
+.proj-meta { display: grid; gap: 9px; margin: 0; }
+.proj-meta div { border-top: 1px solid rgba(255, 255, 255, .12); padding-top: 10px; }
+.proj-meta dt {
+  margin-bottom: 5px;
+  font: 700 .7rem/1 "Archivo", system-ui, sans-serif;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: #ff8a4f;
+}
+.proj-meta dd { margin: 0; color: #f1e6d7; font-size: .98rem; line-height: 1.5; }
+
+
+/* ---------- photo area ---------- */
+.proj-media {
+  position: relative;
+  min-height: var(--media-h);
+  background: #241609;
+}
+
+/* Every photo is a link (it opens the lightbox). */
+.pm {
+  display: block;
+  border-radius: 13px;
+  overflow: hidden;
+}
+.pm img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Without JavaScript only the first photo is shown, as a plain hero image. */
+.proj-media:not(.is-slideshow) { padding: 6px; }
+.proj-media:not(.is-slideshow) .pm { height: 100%; min-height: calc(var(--media-h) - 12px); }
+.proj-media:not(.is-slideshow) .pm:not(:first-child) { display: none; }
+
+/* With JavaScript the photos are stacked and cross-fade. */
+.is-slideshow .pm {
+  position: absolute;
+  inset: 6px;
+  opacity: 0;
+  visibility: hidden;
+  /* visibility waits until the fade-out has finished */
+  transition: opacity .8s ease, visibility 0s linear .8s;
+}
+.is-slideshow .pm.is-active {
+  opacity: 1;
+  visibility: visible;
+  transition: opacity .8s ease;
+}
+
+/* Moot Court: the first photo is shown whole instead of cropped */
+#presidency-moot .pm:first-child img { object-fit: contain; background: #eeeae4; }
+
+
+/* ---------- slideshow controls: counter + dots ---------- */
+.pm-count {
+  position: absolute;
+  right: 18px;
+  bottom: 16px;
+  z-index: 2;
+  padding: 5px 11px;
+  border-radius: 99px;
+  background: rgba(26, 17, 9, .72);
+  color: #fff;
+  font: 600 .78rem/1 "Public Sans", system-ui, sans-serif;
+  letter-spacing: .06em;
+  pointer-events: none;
+}
+
+.pm-dots {
+  position: absolute;
+  left: 50%;
+  bottom: 10px;
+  z-index: 2;
+  display: flex;
+  gap: 2px;
+  padding: 0 6px;
+  border-radius: 99px;
+  background: rgba(26, 17, 9, .55);
+  transform: translateX(-50%);
+}
+.pm-dot {
+  /* 24px tap target, 8px visible dot */
+  position: relative;
+  width: 24px;
+  height: 24px;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+}
+.pm-dot::before {
+  content: "";
+  position: absolute;
+  inset: 8px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, .5);
+  transition: background .3s ease, transform .3s ease;
+}
+.pm-dot:hover::before { background: rgba(255, 255, 255, .85); }
+.pm-dot[aria-current="true"]::before { background: var(--or); transform: scale(1.25); }
+.pm-dot:focus-visible { outline: 2px solid #fff; outline-offset: -2px; border-radius: 50%; }
+
+
+/* ---------- lightbox ---------- */
+.lb {
+  position: fixed;
+  inset: 0;
+  z-index: 120;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px 76px;
+  background: rgba(14, 8, 4, .94);
+}
+.lb[hidden] { display: none; }
+.lb figure { display: flex; flex-direction: column; align-items: center; gap: 14px; max-width: min(1200px, 100%); margin: 0; }
+.lb img { max-width: 100%; max-height: 76vh; border-radius: 12px; background: #2a190b; box-shadow: 0 24px 60px rgba(0, 0, 0, .6); }
+.lb figcaption { max-width: 70ch; text-align: center; color: #efe3d3; font-size: 1rem; line-height: 1.5; }
+.lb figcaption b { display: block; margin-bottom: 2px; color: #fff; font: 600 1.15rem/1.3 "Fraunces", Georgia, serif; }
+.lb figcaption em { display: block; margin-top: 6px; font-style: normal; font-size: .85rem; letter-spacing: .12em; color: #ff8a4f; }
+
+.lb button {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  border: 1px solid rgba(255, 255, 255, .35);
+  border-radius: 50%;
+  background: rgba(255, 255, 255, .08);
+  color: #fff;
+  font-size: 1.6rem;
+  line-height: 1;
+  cursor: pointer;
+  transition: background .2s ease, border-color .2s ease, color .2s ease;
+}
+.lb button:hover { background: var(--or); border-color: var(--or); color: #0a0a0a; }
+.lb-x { top: 18px; right: 18px; }
+.lb-prev { left: 16px; top: 50%; transform: translateY(-50%); }
+.lb-next { right: 16px; top: 50%; transform: translateY(-50%); }
+body.lb-open { overflow: hidden; }
+
+
+/* ---------- small screens ---------- */
+@media (max-width: 860px) {
+  #gallery > .w.sec { padding-inline: 20px; }
+
+  .proj { --media-h: 250px; grid-template-columns: minmax(0, 1fr); }
+  .proj-media { order: -1; }
+  .proj-info { padding: 24px 20px 26px; }
+  .proj h3 { font-size: 1.4rem; }
+
+  .lb { padding: 64px 12px 24px; }
+  .lb img { max-height: 64vh; }
+  .lb-prev, .lb-next { top: auto; bottom: 14px; transform: none; }
+  .lb-prev { left: 24px; }
+  .lb-next { right: 24px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .is-slideshow .pm,
+  .is-slideshow .pm.is-active,
+  .pm-dot::before { transition: none; }
+}

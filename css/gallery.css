@@ -106,10 +106,6 @@
   transition: opacity .8s ease;
 }
 
-/* Moot Court: the first photo is shown whole instead of cropped */
-#presidency-moot .pm:first-child img { object-fit: contain; background: #eeeae4; }
-
-
 /* ---------- slideshow controls: counter + dots ---------- */
 .pm-count {
   position: absolute;

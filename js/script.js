@@ -128,7 +128,7 @@ var VLOGS = [
     c: 'INSTITUTIONAL FIT-OUT',
     d: 'Extended interior tour showcasing finished ceiling acoustics, tiered seating geometry, lighting, and integrated audiovisual execution.',
     src: 'videos/seminar hall 2.webm',
-   poster: 'images/seminar-hall.webp',
+    poster: 'images/seminar-hall.webp',
     duration: '1:10',
     date: 'Bengaluru'
   },
@@ -346,13 +346,25 @@ var VLOGS = [
   }
 })();
 
+/* Contact form: sends the enquiry to hello@infinitebs.in through Web3Forms */
 var fm=document.getElementById("f");
-if(fm) fm.onsubmit=function(e){
+if(fm) fm.addEventListener("submit",function(e){
   e.preventDefault();
-  var f=e.target;
-  location.href="mailto:hello@infinitebs.in?subject="+encodeURIComponent("Website enquiry: "+f.t.value)+"&body="+encodeURIComponent("Name: "+f.n.value+"\nPhone: "+f.p.value+"\n\n"+f.m.value);
-  document.getElementById("note").textContent="Your email app should open with the enquiry filled in.";
-};
+  var note=document.getElementById("note"),btn=fm.querySelector("button[type=submit]");
+  note.textContent="Sending…";
+  btn.disabled=true;
+  fetch(fm.action,{method:"POST",headers:{Accept:"application/json"},body:new FormData(fm)})
+    .then(function(r){return r.json();})
+    .then(function(d){
+      if(!d.success) throw new Error(d.message);
+      fm.reset();
+      note.textContent="Thank you! We have received your enquiry and will call you back soon.";
+    })
+    .catch(function(){
+      note.textContent="Sorry, we could not send that. Please call +91 974 11 365 65 or email hello@infinitebs.in.";
+    })
+    .then(function(){btn.disabled=false;});
+});
 
 (function(){
   var R=matchMedia("(prefers-reduced-motion:reduce)").matches;

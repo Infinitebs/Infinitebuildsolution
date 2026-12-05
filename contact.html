@@ -22,9 +22,14 @@
 <main>
 <section class="pg on" id="contact"><div class="bn i4"><div class="w"><h1>Contact us</h1></div></div>
 <div class="w two sec"><div class="info"><p><b>Contact number</b><a href="tel:+919741136565">+91 974 11 365 65</a></p><p><b>Email Id</b><a href="mailto:hello@infinitebs.in">hello@infinitebs.in</a></p><p><b>Website</b><a href="https://www.infinitebs.in">www.infinitebs.in</a></p><p><b>Principal place of business</b>340, Post Office Road, Sri Bireshwara Kurubhara Sanga, Siddalingapura, Mysuru, Karnataka 570003</p></div>
-<form id="f"><label>Your name<input name="n" required autocomplete="name"></label><label>Phone<input name="p" type="tel" required autocomplete="tel"></label>
-<label>Project type<select name="t"><option>Commercial projects</option><option>Institutional projects</option><option>Residential projects</option><option>Industrial projects</option><option>Interiors and Fit out projects</option></select></label>
-<label>About your project<textarea name="m" rows="5"></textarea></label><button class="btn" type="submit">Send enquiry</button><small class="mut" id="note"></small></form></div></section>
+<form id="f" action="https://api.web3forms.com/submit" method="POST">
+<input type="hidden" name="access_key" value="62a0f159-2908-40c0-bb82-a9984b04365d">
+<input type="hidden" name="subject" value="New enquiry from the Infinite Building Solutions website">
+<input type="hidden" name="from_name" value="Infinite Building Solutions website">
+<input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" hidden>
+<label>Your name<input name="name" required autocomplete="name"></label><label>Phone<input name="phone" type="tel" required autocomplete="tel"></label>
+<label>Project type<select name="project_type"><option>Commercial projects</option><option>Institutional projects</option><option>Residential projects</option><option>Industrial projects</option><option>Interiors and Fit out projects</option></select></label>
+<label>About your project<textarea name="message" rows="5"></textarea></label><button class="btn" type="submit">Send enquiry</button><small class="mut" id="note" role="status" aria-live="polite"></small></form></div></section>
 </main>
 <footer><div class="w ft">
 <div class="ft-brand"><img src="images/logo.webp" alt="Infinite Building Solutions"><p class="ft-tag">Adapt – Transform – Innovate &amp; Repeat</p>
@@ -37,6 +42,6 @@
 <div><span class="ft-h">Get in touch</span><div class="ft-contact"><a href="tel:+919741136565">+91 974 11 365 65</a><a href="mailto:hello@infinitebs.in">hello@infinitebs.in</a><a href="https://www.infinitebs.in">www.infinitebs.in</a></div></div>
 </div>
 <div class="w ft-bar">© 2026 Infinite Building Solutions. All rights reserved.</div></footer>
-<script src="js/script.js?v=20261129a" defer></script>
+<script src="js/script.js?v=20261205b" defer></script>
 <a class="wa-fab" href="https://wa.me/919741136565?text=Hi%20Infinite%20Building%20Solutions%2C%20I%27d%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener noreferrer" aria-label="Chat with us on WhatsApp"><span class="wa-label">Chat on WhatsApp</span><img src="images/whatsapp-hat.webp" alt="" width="84"></a>
 </body></html>
